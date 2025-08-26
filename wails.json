@@ -1,0 +1,15 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "sudoku",
+  "outputfilename": "sudoku",
+   "frontend": {
+    "dir": "frontend",
+    "install": "",
+    "build": "",
+    "bridge": ""
+  },
+  "author": {
+    "name": "srijith13",
+    "email": "srijith31@gmail.com"
+  }
+}

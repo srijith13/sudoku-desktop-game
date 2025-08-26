@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Sudoku (Wails)</title>
+      <link rel="stylesheet" href="style.css" />
+   </head>
+   <body>
+      <div class="app">
+         <header>
+            <h1>Sudoku</h1>
+            <div class="controls">
+               <label>
+                  Difficulty
+                  <select id="difficulty">
+                     <option value="easy">Easy</option>
+                     <option value="medium">Medium</option>
+                     <option value="hard">Hard</option>
+                  </select>
+               </label>
+               <button id="new-game">New Game</button>
+               <button id="reveal">Reveal</button>
+               <span id="status"></span>
+            </div>
+         </header>
+         <div id="board" class="board"></div>
+         <footer>
+            <p>Tip: Click a cell and type 1..9. Backspace clears.</p>
+         </footer>
+      </div>
+      <script src="/wails/ipc.js"></script>
+      <script src="wails.js"></script>
+      <script src="main.js"></script>
+   </body>
+</html>
